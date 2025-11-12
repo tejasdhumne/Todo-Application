@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+          <link rel="stylesheet" href="index.css">
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+        <script src="https://kit.fontawesome.com/c591a85453.js" crossorigin="anonymous"></script>
+          <title>TODO</title>
+    </head>
+    <body>
+          <div class="d1">
+            <h1 style="letter-spacing: 10px;font-size: 50px;color: red;">TODO APPLICATION</h1>
+            <br><br>
+            <input id="userVal" class="w-75" placeholder="Enter Your Task" style="border: 1px solid red;">
+             <br><br>
+            <button onclick="addElement()" class="btn btn-outline-danger">ADD</button>
+            <br><br>
+            <h4 id="errorMsg" style="color: red;"> </h4>
+            <div class="w-75">
+                <ul  class="w-100" id="root" >List of items</ul>
+            </div>
+            <button onclick="savetodo()" class="btn btn-success">SAVE</button>
+          </div>
+
+
+
+
+
+        <script src="index.js"></script>
+    </body>
+</html>
